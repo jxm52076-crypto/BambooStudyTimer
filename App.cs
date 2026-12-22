@@ -13,10 +13,10 @@ using System.Reflection;
 using System.Threading;
 using Microsoft.Win32;
 
-[assembly: AssemblyTitle("pigpig study")]
-[assembly: AssemblyProduct("pigpig study")]
-[assembly: AssemblyVersion("1.2.1.0")]
-[assembly: AssemblyFileVersion("1.2.1.0")]
+[assembly: AssemblyTitle("Piggy Study Timer")]
+[assembly: AssemblyProduct("Piggy Study Timer")]
+[assembly: AssemblyVersion("1.2.2.0")]
+[assembly: AssemblyFileVersion("1.2.2.0")]
 
 namespace Bamboo
 {
@@ -277,7 +277,7 @@ namespace Bamboo
             bool first;
             using (var single = new Mutex(true, @"Local\BambooStudyTimer_2026", out first))
             {
-                if (!first) { MessageBox.Show("计时器已在运行，请从任务栏打开。","pigpig study"); return; }
+                if (!first) { MessageBox.Show("计时器已在运行，请从任务栏打开。","Piggy Study Timer"); return; }
                 try
                 {
                     var app = new Application();

@@ -148,7 +148,7 @@ namespace Bamboo
                     demo.Save(path);
                     var desktop = new Desktop(path);
                     win = desktop.Win;
-                    Check(win.Title == "pigpig study" && ((TextBlock)win.FindName("Brand")).Text == win.Title,
+                    Check(win.Title == "Piggy Study Timer" && ((TextBlock)win.FindName("Brand")).Text == win.Title,
                         "window and timer display name");
                     var icon = (BitmapFrame)win.Icon;
                     Check(icon.Decoder.Frames.Any(f => f.PixelWidth == 16) &&
@@ -159,6 +159,10 @@ namespace Bamboo
                     win.Dispatcher.Invoke(DispatcherPriority.ApplicationIdle,new Action(delegate {}));
                     Check(((TextBlock)win.FindName("PauseText")).Text=="继续","reopen paused");
                     Press("Pause");
+                    var titleRow = (StackPanel)((TextBlock)win.FindName("Brand")).Parent;
+                    var banner = (Border)titleRow.Parent;
+                    Check(titleRow.DesiredSize.Width <= banner.ActualWidth - 2 * banner.BorderThickness.Left,
+                        "full title and stars fit the banner");
                     Snapshot("preview");
                     Press("Pause");
                     Check(Journal.Load(path).State==Mode.Paused,"pause and persist");

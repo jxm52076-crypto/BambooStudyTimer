@@ -1,8 +1,8 @@
-# pigpig study
+# Piggy Study Timer
 
 一只坐在粉云上读书的小猪，陪你在 Windows 上专注学习。写下任务名再开始计时，离开电脑时自动暂停，晚上可以在日历里回顾今天学了多久、学了什么。
 
-[下载 Windows 版](https://github.com/jxm52076-crypto/pigpig-study/releases/latest) · [使用说明](使用说明.md)
+[下载 Windows 版](https://github.com/jxm52076-crypto/piggy-study-timer/releases/latest) · [使用说明](使用说明.md)
 
 | 专注计时 | 学习日历 |
 | --- | --- |
@@ -12,7 +12,7 @@
 
 ## 开始使用
 
-从 Releases 下载 `pigpig-study.exe`，在 64 位 Windows 10 或 11 上双击运行。需要 .NET Framework 4.8，无需单独下载插画或图标。
+从 Releases 下载 `piggy-study-timer.exe`，在 64 位 Windows 10 或 11 上双击运行。需要 .NET Framework 4.8，无需单独下载插画或图标。
 
 1. **计时**　输入任务名称，例如「项目开发」，按回车或点「开始」。最小化后仍会计时。连续 5 分钟没有键鼠操作会自动暂停，恢复操作后继续。可在设置中调整为 1 至 60 分钟。
 2. **结束**　点击「结束」后，时长自动记入对应任务。点「新建任务」可以改学别的内容，也可以点「写学习备注」记录心得。
@@ -35,7 +35,7 @@
 
 程序已内置云朵小猪图标。修改 `assets/cloud-pig.xaml` 后，可运行 `.\assets\build-icon.ps1` 重新生成多尺寸 ICO，再构建程序。
 
-测试会短暂打开 WPF 窗口，使用独立临时存档，并将预览图写入 `tests`。构建产物是根目录下的 `pigpig study.exe`。
+测试会短暂打开 WPF 窗口，使用独立临时存档，并将预览图写入 `tests`。构建产物是根目录下的 `Piggy Study Timer.exe`。
 
 - `Clock.cs` 负责空闲判断、跨日结算和本地存储。
 - `Main.xaml` 和 `App.cs` 负责计时界面、Windows 输入检测、锁屏和电源事件。
