@@ -1,5 +1,5 @@
 <Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
- xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="竹间自习"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="pigpig study"
  WindowStartupLocation="CenterScreen" ResizeMode="CanMinimize" SizeToContent="WidthAndHeight"
  FontFamily="Microsoft YaHei UI" FontSize="15" Foreground="#60384A" Background="#FFF8FA"
  UseLayoutRounding="True" TextOptions.TextFormattingMode="Display">
@@ -56,7 +56,7 @@
       <Path Fill="#E69E57" Data="M9 2 Q10 11 18 12 Q10 13 9 22 Q8 13 0 12 Q8 11 9 2 Z"/>
       <Path Fill="#E292AB" Data="M18 0 Q18 4 22 4 Q18 4 18 9 Q18 4 14 4 Q18 4 18 0 Z"/>
      </Grid>
-     <TextBlock Text="Study Timer" FontFamily="Segoe UI" FontWeight="Bold" FontSize="23" Margin="11,-2,11,0"/>
+     <TextBlock x:Name="Brand" Text="pigpig study" FontFamily="Segoe UI" FontWeight="Bold" FontSize="23" Margin="11,-2,11,0"/>
      <Grid Width="22" Height="22" VerticalAlignment="Center">
       <Path Fill="#E69E57" Data="M9 2 Q10 11 18 12 Q10 13 9 22 Q8 13 0 12 Q8 11 9 2 Z"/>
       <Path Fill="#E292AB" Data="M18 0 Q18 4 22 4 Q18 4 18 9 Q18 4 14 4 Q18 4 18 0 Z"/>
