@@ -60,8 +60,8 @@ namespace Bamboo
         Button Btn(string id) { return Get<Button>(id); }
         void Label(string id, string value) { Get<TextBlock>(id).Text = value; }
         static Brush Color(string hex) { return (Brush)new BrushConverter().ConvertFromString(hex); }
-        static readonly Brush Live = Color("#469568"), Away = Color("#C08732"),
-            LiveBg = Color("#E7E4EECF"), AwayBg = Color("#FFF0CF");
+        static readonly Brush Live = Color("#D74D7A"), Away = Color("#94619A"),
+            LiveBg = Color("#F5FFDEEA"), AwayBg = Color("#F2E6F7");
 
         public Desktop(string file)
         {
@@ -70,9 +70,9 @@ namespace Bamboo
             data.PrepareForOpen();
             clock = new StudyClock(data, DateTime.Now, Windows.GetTickCount64(), Windows.Idle());
             using (var xml = Resource("Main.xaml")) Win = (Window)XamlReader.Load(xml);
-            using (var stream = Resource("forest.png"))
+            using (var stream = Resource("cloud-lake-mist.png"))
                 Get<Image>("Scene").Source = BitmapFrame.Create(stream, BitmapCreateOptions.None, BitmapCacheOption.OnLoad);
-            using (var stream = Resource("rabbit.ico"))
+            using (var stream = Resource("cloud-pig.ico"))
                 Win.Icon = BitmapFrame.Create(stream, BitmapCreateOptions.None, BitmapCacheOption.OnLoad);
 
             foreach (int n in Enumerable.Range(1,60))
@@ -180,7 +180,7 @@ namespace Bamboo
         void SetPin()
         {
             Win.Topmost = data.Pinned;
-            Btn("Pin").Background = Color(data.Pinned ? "#FFE093" : "#EEFFFEF2");
+            Btn("Pin").Background = Color(data.Pinned ? "#FFB7CD" : "#F7FFFCFD");
             Btn("Pin").ToolTip = data.Pinned ? "取消置顶" : "窗口置顶";
             Btn("Pin").Content = data.Pinned ? "\uE77A" : "\uE718";
         }

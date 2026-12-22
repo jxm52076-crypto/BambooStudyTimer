@@ -7,3 +7,4 @@ tests/*.png
 .vs/
 bin/
 obj/
+*.lnk

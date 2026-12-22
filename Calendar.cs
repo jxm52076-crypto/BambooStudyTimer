@@ -134,20 +134,20 @@ namespace Bamboo
             bool noted = item != null && !string.IsNullOrEmpty(item.Note);
             var button = new Button {
                 Tag = key, Margin = new Thickness(1), IsEnabled = date <= DateTime.Today,
-                Background = chosen ? Color("#34735A") : ms > 0 ? LiveBg : Brushes.Transparent,
+                Background = chosen ? Color("#B83E68") : ms > 0 ? LiveBg : Brushes.Transparent,
                 BorderBrush = today ? Live : Brushes.Transparent,
                 ToolTip = noted ? item.Note : null
             };
             var grid = new Grid { Width = 40, Height = 36 };
             grid.Children.Add(new TextBlock {
                 Text = date.Day.ToString(), FontSize = 14, HorizontalAlignment = HorizontalAlignment.Center,
-                VerticalAlignment = VerticalAlignment.Top, Foreground = chosen ? Brushes.White : Color("#304E40"),
+                VerticalAlignment = VerticalAlignment.Top, Foreground = chosen ? Brushes.White : Color("#60384A"),
                 FontWeight = today || chosen ? FontWeights.Bold : FontWeights.Normal
             });
             var duration = new TextBlock {
                 Text = ShortTime(ms), FontSize = 12, FontFamily = new FontFamily("Consolas"),
                 HorizontalAlignment = HorizontalAlignment.Center, VerticalAlignment = VerticalAlignment.Bottom,
-                Foreground = chosen ? Brushes.White : Color("#376946")
+                Foreground = chosen ? Brushes.White : Color("#923D5C")
             };
             grid.Children.Add(duration);
             if (today) todayCell = duration;
@@ -194,7 +194,7 @@ namespace Bamboo
             var row = new DockPanel { Height = 24 };
             var time = new TextBlock {
                 Text = StudyClock.Display(ms,true), FontFamily = new FontFamily("Consolas"),
-                FontSize = 14, Margin = new Thickness(5,2,1,0), Foreground = Color("#34735A")
+                FontSize = 14, Margin = new Thickness(5,2,1,0), Foreground = Color("#B83E68")
             };
             DockPanel.SetDock(time,Dock.Right);
             row.Children.Add(time);
