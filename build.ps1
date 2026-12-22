@@ -10,7 +10,7 @@ try {
         & .\tests\Test.exe
         if ($LASTEXITCODE) { throw "Tests failed" }
     } else {
-        & "$fx\csc.exe" @argsList /target:winexe "/out:pigpig study.exe" App.cs Clock.cs Calendar.cs
+        & "$fx\csc.exe" @argsList /target:winexe "/out:Piggy Study Timer.exe" App.cs Clock.cs Calendar.cs
         if ($LASTEXITCODE) { throw "Build failed" }
     }
 } finally { Pop-Location }
