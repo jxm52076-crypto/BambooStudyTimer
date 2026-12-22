@@ -148,6 +148,8 @@ namespace Bamboo
                     demo.Save(path);
                     var desktop = new Desktop(path);
                     win = desktop.Win;
+                    Check(win.Title == "pigpig study" && ((TextBlock)win.FindName("Brand")).Text == win.Title,
+                        "window and timer display name");
                     var icon = (BitmapFrame)win.Icon;
                     Check(icon.Decoder.Frames.Any(f => f.PixelWidth == 16) &&
                         icon.Decoder.Frames.Any(f => f.PixelWidth == 256), "window icon frames");
