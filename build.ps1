@@ -3,7 +3,7 @@ $ErrorActionPreference = 'Stop'
 Push-Location $PSScriptRoot
 try {
     $fx = "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319"
-    $argsList = @('/nologo','/utf8output','/optimize+','/codepage:65001',"/lib:$fx\WPF",'/reference:WindowsBase.dll,PresentationFramework.dll,PresentationCore.dll,System.Xaml.dll','/resource:Main.xaml,Main.xaml','/resource:assets\forest.png,forest.png','/resource:assets\rabbit.ico,rabbit.ico','/win32icon:assets\rabbit.ico')
+    $argsList = @('/nologo','/utf8output','/optimize+','/codepage:65001',"/lib:$fx\WPF",'/reference:WindowsBase.dll,PresentationFramework.dll,PresentationCore.dll,System.Xaml.dll','/resource:Main.xaml,Main.xaml','/resource:assets\cloud-lake-mist.png,cloud-lake-mist.png','/resource:assets\cloud-pig.ico,cloud-pig.ico','/win32icon:assets\cloud-pig.ico')
     if ($Test) {
         & "$fx\csc.exe" @argsList /target:exe /main:Bamboo.Tests /out:tests\Test.exe App.cs Clock.cs Calendar.cs tests\Tests.cs
         if ($LASTEXITCODE) { throw "Test build failed" }
